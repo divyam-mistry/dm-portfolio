@@ -96,13 +96,13 @@ export default function Hero() {
         </div>
 
         <motion.figure {...rise(0.25)} className="order-1 flex flex-col items-start gap-4 md:order-2 md:items-center">
-          <div className="group relative h-36 w-36 overflow-hidden rounded-[2rem] border border-rule-strong sm:h-52 sm:w-52">
+          <div className="group relative h-44 w-44 overflow-hidden rounded-[2rem] border border-rule-strong sm:h-64 sm:w-64">
             <Image
               src="/avatar.jpg"
               alt={profile.name}
               fill
               priority
-              sizes="(min-width: 640px) 208px, 144px"
+              sizes="(min-width: 640px) 256px, 176px"
               className="object-cover grayscale contrast-[1.05] transition-[filter,transform] duration-700 group-hover:scale-[1.03] group-hover:grayscale-0"
             />
           </div>

@@ -17,7 +17,7 @@ const jetbrains = JetBrains_Mono({
   variable: "--font-jetbrains",
 });
 
-const title = "Divyam Mistry — Software Engineer";
+const title = "Divyam Mistry — AI Engineer";
 const description =
   "Divyam Mistry is an AI engineer at KeeMakr. Previously at Strique, building streaming AI chat, AI-generated reports, credit billing and product-feed pipelines.";
 

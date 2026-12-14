@@ -83,7 +83,7 @@ export default function Hero() {
             {...rise(0.12)}
             className="balance mt-6 text-[2rem] leading-[1.18] font-medium tracking-[-0.04em] text-ink sm:mt-8 sm:text-[2.6rem] lg:text-[2.8rem]"
           >
-            I&apos;m a software engineer building{" "}
+            I&apos;m an AI engineer building{" "}
             <a href="#work" className="rule-link">
               agentic AI products
             </a>{" "}

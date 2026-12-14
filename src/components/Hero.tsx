@@ -114,7 +114,7 @@ export default function Hero() {
 
       <motion.div {...rise(0.4)} className="mt-20 sm:mt-24">
         <p className="font-mono text-[11px] tracking-[0.2em] text-muted uppercase">Shipped at</p>
-        <div className="mt-6 grid grid-cols-2 items-center gap-x-6 gap-y-6 sm:grid-cols-5">
+        <div className="mt-6 grid grid-cols-2 items-center gap-x-6 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
           {profile.shippedAt.map((company) => (
             <div key={company.name} className="flex sm:justify-center">
               <Logo company={company} />

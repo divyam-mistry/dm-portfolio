@@ -19,13 +19,13 @@ const jetbrains = JetBrains_Mono({
 
 const title = "Divyam Mistry — Software Engineer";
 const description =
-  "Divyam Mistry is a software engineer at Strique building streaming AI chat, AI-generated reports, credit billing and product-feed pipelines.";
+  "Divyam Mistry is an AI engineer at KeeMakr. Previously at Strique, building streaming AI chat, AI-generated reports, credit billing and product-feed pipelines.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
-  keywords: ["Divyam Mistry", "Software Engineer", "Strique", "Next.js", "Python", "FastAPI", "Portfolio"],
+  keywords: ["Divyam Mistry", "Software Engineer", "AI Engineer", "KeeMakr", "Strique", "Next.js", "Python", "FastAPI", "Portfolio"],
   authors: [{ name: "Divyam Mistry", url: siteUrl }],
   alternates: { canonical: "/" },
   openGraph: {

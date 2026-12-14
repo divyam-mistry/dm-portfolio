@@ -80,18 +80,19 @@ export const siteUrl = "https://divyam-mistry.vercel.app";
 
 export const profile = {
   name: "Divyam Mistry",
-  role: "Software Engineer",
+  role: "AI Engineer",
   timezone: "Asia/Kolkata",
   timezoneLabel: "IST",
   base: "Mumbai, India",
   baseShort: "MUM, IND",
   about:
-    "I'm a full-stack engineer at Strique, where I've spent two and a half years on an agentic AI marketing platform: streaming chat, AI-generated reports, credit billing and product-feed pipelines. Before that I shipped GST compliance features to India Compliance, an open-source app for ERPNext, and built payment integrations and booking webhooks at Simulas. I care about systems that hold up under real load, and interfaces that make them feel effortless.",
+    "I'm an AI engineer at KeeMakr, which makes Kee, an AI operator that runs day-to-day work for small and medium businesses. Before that I spent two and a half years at Strique on an agentic AI marketing platform: streaming chat, AI-generated reports, credit billing and product-feed pipelines. Earlier I shipped GST compliance features to India Compliance, an open-source app for ERPNext, and built payment integrations and booking webhooks at Simulas. I care about systems that hold up under real load, and interfaces that make them feel effortless.",
   /**
    * Logos render as single-colour masks, so only their alpha matters. `displayHeight` balances optical size.
    * `wordmark` sets the name in type beside marks whose source files have no legible lettering.
    */
   shippedAt: [
+    { name: "KeeMakr", logo: "/logos/keemakr.png", width: 695, height: 140, displayHeight: 24 },
     { name: "Strique", logo: "/logos/strique.svg", width: 112, height: 36, displayHeight: 32 },
     { name: "Resilient Tech", logo: "/logos/resilient.png", width: 454, height: 97, displayHeight: 26 },
     { name: "ERPNext", logo: "/logos/erpnext.svg", width: 116, height: 20, displayHeight: 21 },
@@ -113,16 +114,25 @@ export const profile = {
     },
   ],
   now: {
-    company: "Strique",
-    role: "Software Engineer",
+    company: "KeeMakr",
+    role: "AI Engineer",
   },
 };
 
 export const experiences: Experience[] = [
   {
+    company: "KeeMakr",
+    role: "AI Engineer",
+    period: "Nov 2026 – Present",
+    location: "Mumbai · AI operator for small and medium businesses",
+    description: [
+      "Building Kee, an AI business manager that sits on top of a company's existing tools and runs work across sales, marketing, operations, finance and support, escalating what needs a human.",
+    ],
+  },
+  {
     company: "Strique",
     role: "Software Engineer",
-    period: "Apr 2024 – Present",
+    period: "Apr 2024 – Oct 2026",
     location: "Mumbai · Agentic AI marketing platform",
     description: [
       "Co-built the streaming chat backend for an agentic AI marketing assistant, then added live multi-step plan tracking, slash commands and custom team commands.",

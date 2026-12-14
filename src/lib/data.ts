@@ -856,7 +856,7 @@ export const education: Education = {
 };
 
 export const stats: Stat[] = [
-  { value: "3+ Yrs", label: "Shipping to production" },
+  { value: "3.5+ Yrs", label: "Shipping to production" },
   { value: "93.5%", label: "Smaller chat payloads" },
   { value: "77.5%", label: "Retrieval recall@5 (RAG)" },
   { value: "80–98%", label: "Faster slow queries" },

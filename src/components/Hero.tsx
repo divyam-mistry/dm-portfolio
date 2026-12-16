@@ -93,6 +93,28 @@ export default function Hero() {
             </a>{" "}
             that hold up in production.
           </motion.h1>
+
+          <motion.a
+            {...rise(0.2)}
+            href={profile.certification.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group mt-8 inline-flex items-center gap-3 rounded-full border border-rule-strong py-1.5 pr-4 pl-1.5 transition-colors duration-300 hover:border-accent sm:mt-10"
+          >
+            <Image
+              src={profile.certification.image}
+              alt=""
+              width={40}
+              height={40}
+              className="h-10 w-10 shrink-0 transition-transform duration-500 group-hover:rotate-[-6deg]"
+            />
+            <span className="flex flex-col leading-tight">
+              <span className="text-sm font-medium text-ink">{profile.certification.name}</span>
+              <span className="font-mono text-[10px] tracking-[0.14em] text-muted uppercase">
+                {profile.certification.level} · {profile.certification.issuer} · Verify ↗
+              </span>
+            </span>
+          </motion.a>
         </div>
 
         <motion.figure {...rise(0.25)} className="order-1 flex flex-col items-start gap-4 md:order-2 md:items-center">

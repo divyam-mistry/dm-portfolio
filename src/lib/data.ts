@@ -87,6 +87,13 @@ export const profile = {
   baseShort: "MUM, IND",
   about:
     "I'm an AI engineer at KeeMakr, which makes Kee, an AI operator that runs day-to-day work for small and medium businesses. Before that I spent two and a half years at Strique on an agentic AI marketing platform: streaming chat, AI-generated reports, credit billing and product-feed pipelines. Earlier I shipped GST compliance features to India Compliance, an open-source app for ERPNext, and built payment integrations and booking webhooks at Simulas. I care about systems that hold up under real load, and interfaces that make them feel effortless.",
+  certification: {
+    name: "Claude Certified Architect",
+    level: "Foundations",
+    issuer: "Anthropic",
+    image: "/badges/claude-certified-architect.png",
+    url: "https://www.credly.com/badges/f1f88e26-83a9-4d22-9179-105a468431ae/public_url",
+  },
   /**
    * Logos render as single-colour masks, so only their alpha matters. `displayHeight` balances optical size.
    * `wordmark` sets the name in type beside marks whose source files have no legible lettering.
